@@ -39,6 +39,7 @@ Specifying the context and requirements of a system
 
 
 
+<img width="893" height="808" alt="image" src="https://github.com/user-attachments/assets/c7979034-cf4e-4da0-80e7-515f25b65944" />
 
 
 
@@ -57,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="745" height="746" alt="image" src="https://github.com/user-attachments/assets/8e80eccb-0405-4b3e-a1d6-6fc42d06ace8" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -66,6 +68,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="722" height="447" alt="image" src="https://github.com/user-attachments/assets/2d6bde0b-1b88-40a3-bc03-bbdda717802b" />
 
 
 # PACKAGE DIAGRAM:
@@ -78,6 +81,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="930" height="527" alt="image" src="https://github.com/user-attachments/assets/0035bb82-0bda-4b59-a790-6fb8bc91855a" />
 
 
 
@@ -96,6 +100,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="1044" height="1506" alt="image" src="https://github.com/user-attachments/assets/041e8711-2c89-4c55-b391-5ccfe8620f30" />
 
 
 
@@ -104,6 +109,8 @@ Describe the steps performed in a UML use case.
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
+
+<img width="935" height="716" alt="image" src="https://github.com/user-attachments/assets/02b1e7ca-feb7-4662-aa9c-3a2aba82cab7" />
 
 
 # BENEFITS OF SEQUENCE DIAGRAM
